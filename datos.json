@@ -1,0 +1,37 @@
+[
+  { 
+    "id": "1", 
+    "titulo": "Zelda: BotW",
+    "consola": "Switch",
+    "precio": "$1,200 MXN",
+    "img": "https://media.es.wired.com/photos/638fd68c7db986e0c2d6b19a/4:3/w_2132,h_1599,c_limit/Breath-of-the-Wild-Casual-Gamer-Culture.jpg"
+  },
+  { 
+    "id": "2", 
+    "titulo": "Halo Infinite", 
+    "consola": "Xbox",
+    "precio": "$1,100 MXN",
+    "img": "https://m.media-amazon.com/images/I/81r6IF9GNNL._AC_UF1000,1000_QL80_.jpg"
+  },
+  { 
+    "id": "3", 
+    "titulo": "God of War", 
+    "consola": "PS5",
+    "precio": "$1,400 MXN",
+    "img": "https://sm.ign.com/ign_latam/game/g/god-of-war/god-of-war-ragnarok_e91t.jpg"
+  },
+  { 
+    "id": "4", 
+    "titulo": "Spider-Man 2", 
+    "consola": "PS5",
+    "precio": "$1,350 MXN",
+    "img": "https://image.api.playstation.com/vulcan/ap/rnd/202306/1219/2028edeaf4c0b60142550a3d6e024b6009853ceb9f51591e.jpg"
+  },
+  { 
+    "id": "5", 
+    "titulo": "Mario Kart 8", 
+    "consola": "Switch",
+    "precio": "$1,150 MXN",
+    "img": "https://m.media-amazon.com/images/I/71C9pOGlKtL._AC_UF1000,1000_QL80_.jpg"
+  }
+]
